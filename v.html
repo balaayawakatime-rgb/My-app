@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>MK FULL MOVES GUIDE</title>
+
+<style>
+body { background:black; color:white; font-family:Arial; text-align:center; }
+h1 { color:red; }
+
+select { padding:10px; margin:10px; }
+
+.box {
+    margin:20px;
+    padding:20px;
+    border:2px solid red;
+    background:#111;
+}
+
+.move {
+    margin:10px;
+    padding:10px;
+    background:#222;
+    border-left:5px solid red;
+}
+</style>
+</head>
+
+<body>
+
+<h1>🔥 MK FULL MOVES 🔥</h1>
+
+<div class="box">
+
+<select id="char" onchange="show()">
+<option value="">Select Character</option>
+
+<option value="scorpion">Scorpion</option>
+<option value="subzero">Sub-Zero</option>
+<option value="liu">Liu Kang</option>
+<option value="kitana">Kitana</option>
+<option value="kabal">Kabal</option>
+
+</select>
+
+<div id="moves"></div>
+
+</div>
+
+<script>
+function show() {
+let c = document.getElementById("char").value;
+let m = "";
+
+// SCORPION
+if (c==="scorpion") {
+m = `
+<div class="move">🔥 Special: Spear → → Punch</div>
+<div class="move">🔥 Teleport: ↓ ↓ Kick</div>
+
+<div class="move">💀 Fatality 1: ↓ → ↓ → Punch</div>
+<div class="move">💀 Fatality 2: → ↓ → Kick</div>
+
+<div class="move">👶 Babality: ↓ ↓ ↓ Kick</div>
+<div class="move">🤝 Friendship: → → ↓ Punch</div>
+<div class="move">🐉 Animality: ↓ ↓ → Kick</div>
+
+<div class="move">⚡ Brutality: Combo (Punch Punch Kick Kick Fast)</div>
+`;
+}
+
+// SUB ZERO
+if (c==="subzero") {
+m = `
+<div class="move">❄️ Ice Ball: ↓ → Punch</div>
+<div class="move">❄️ Slide: ← → Kick</div>
+
+<div class="move">💀 Fatality 1: → ↓ → Punch</div>
+<div class="move">💀 Fatality 2: ↓ ↓ → Kick</div>
+
+<div class="move">👶 Babality: ↓ ↓ ↓ Kick</div>
+<div class="move">🤝 Friendship: → → ↓ Punch</div>
+<div class="move">🐉 Animality: ↓ ↓ → Kick</div>
+
+<div class="move">⚡ Brutality: Fast combo hits</div>
+`;
+}
+
+// LIU KANG
+if (c==="liu") {
+m = `
+<div class="move">🔥 Fireball: → → Punch</div>
+<div class="move">🔥 Bicycle Kick: Hold Kick</div>
+
+<div class="move">💀 Fatality 1: → ← → Kick</div>
+<div class="move">💀 Dragon Fatality: ↓ ↓ → Punch</div>
+
+<div class="move">👶 Babality: ↓ ↓ ↓ Kick</div>
+<div class="move">🤝 Friendship: → → ↓ Punch</div>
+<div class="move">🐉 Animality: ↓ ↓ → Kick</div>
+`;
+}
+
+// KITANA
+if (c==="kitana") {
+m = `
+<div class="move">🌀 Fan Throw: → → Punch</div>
+
+<div class="move">💀 Fatality: ↓ ↓ → Kick</div>
+<div class="move">👶 Babality: ↓ ↓ ↓ Kick</div>
+<div class="move">🤝 Friendship: → → ↓ Punch</div>
+`;
+}
+
+// KABAL
+if (c==="kabal") {
+m = `
+<div class="move">💨 Dash: → → Kick</div>
+
+<div class="move">💀 Fatality: → ← → Kick</div>
+<div class="move">👶 Babality: ↓ ↓ ↓ Kick</div>
+<div class="move">🤝 Friendship: → → ↓ Punch</div>
+`;
+}
+
+document.getElementById("moves").innerHTML = m;
+}
+</script>
+
+</body>
+</html>
